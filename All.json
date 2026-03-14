@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Abram",
+    "id": "1",
+    "description": "Description",
+    "village": "Sindising",
+    "rice": "2/- ମାଣ Rices",
+    "money": "200/-",
+    "things": "No",
+    "status": "Marriage / ଝିଅ",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Balu",
+    "id": "19",
+    "description": "Description",
+    "village": "Jallanga",
+    "rice": "No",
+    "money": "100/-",
+    "things": "No",
+    "status": "Marriage",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Basanga Raita",
+    "id": "5",
+    "description": "Description",
+    "village": "Bagamari",
+    "rice": "No",
+    "money": "500/-",
+    "things": "No",
+    "status": "Marriage ( Me )",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Dandashi Bhuyan",
+    "id": "20",
+    "description": "Description",
+    "village": "Kalambatal",
+    "rice": "No",
+    "money": "100/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Gajendra",
+    "id": "13",
+    "description": "Description",
+    "village": "U.Sunapur",
+    "rice": "1/- ମାଣ Rice",
+    "money": "200/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Ghanashyam Bhuyan",
+    "id": "7",
+    "description": "Description",
+    "village": "R.Nusahi",
+    "rice": "1/- ମାଣ Rice",
+    "money": "200/-",
+    "things": "No",
+    "status": "Son",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Gouranga Sabar",
+    "id": "17",
+    "description": "Description",
+    "village": "Dekusahi",
+    "rice": "No",
+    "money": "No",
+    "things": "1000/- ଚିନି 3kg",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Jagannath Sabar",
+    "id": "4",
+    "description": "Description",
+    "village": "Dekusahi",
+    "rice": "2/- ମାଣ Rices",
+    "money": "100/-",
+    "things": "No",
+    "status": "( ଏକୁସିଆ )",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Kanu Sabar",
+    "id": "18",
+    "description": "Description",
+    "village": "Dekusahi",
+    "rice": "2/- ମାଣ Rices",
+    "money": "300/-",
+    "things": "No",
+    "status": "ଫୁଲ ବିଭା",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Karunakara Bhuyan",
+    "id": "6",
+    "description": "Description",
+    "village": "Paralakhemundi",
+    "rice": "No",
+    "money": "500/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Limo Bhuyan",
+    "id": "10",
+    "description": "Description",
+    "village": "R.Nusahi",
+    "rice": "2/-",
+    "money": "200/-",
+    "things": "No",
+    "status": "ଝଅ",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Mantu Brother",
+    "id": "9",
+    "description": "Description",
+    "village": "Sunapur",
+    "rice": "2/- ମାଣ Rice",
+    "money": "200/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Muna Sabar",
+    "id": "3",
+    "description": "Description",
+    "village": "Gudisahi",
+    "rice": "1/- ମାଣ",
+    "money": "500/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Nilambar Sabar",
+    "id": "16",
+    "description": "Description",
+    "village": "Dekusahi",
+    "rice": "No",
+    "money": "No",
+    "things": "ବାଇଗଣ ୧/- କୁଣ୍ଟେଲ୍",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Rajiba Bhuyan",
+    "id": "11",
+    "description": "Description",
+    "village": "R.Nusahi",
+    "rice": "No",
+    "money": "1000/-",
+    "things": "No",
+    "status": "ଝିଅ",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Sahadeva Gamanga",
+    "id": "8",
+    "description": "Description",
+    "village": "R.Nusahi",
+    "rice": "2/- ମାଣ Rices",
+    "money": "500/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Sanjita Bhuyan",
+    "id": "12",
+    "description": "Description",
+    "village": "U.Sunapur",
+    "rice": "No",
+    "money": "100/-",
+    "things": "No",
+    "status": "ପୁଅ",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Sanjita Nayak",
+    "id": "18",
+    "description": "Description",
+    "village": "Dekusahi",
+    "rice": "No",
+    "money": "No",
+    "things": "500 (token)",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Sukhu Bhyan",
+    "id": "21",
+    "description": "Description",
+    "village": "Sindising",
+    "rice": "1/- ମାଣ Rice",
+    "money": "100/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Sunita Dalai",
+    "id": "14",
+    "description": "Description",
+    "village": "Dekusahi",
+    "rice": "10/- ମାଣ ଧାନ",
+    "money": "500/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  },
+  {
+    "name": "Surendra Bhuyan",
+    "id": "2",
+    "description": "Description",
+    "village": "Munising",
+    "rice": "2/- Rices",
+    "money": "200/-",
+    "things": "No",
+    "status": "No",
+    "imageUrl": "https://shorturl.at/vFWtd"
+  }
+]
